@@ -1,3 +1,5 @@
+## Json Code povided as a parameter for for each block
+
 [
   {
     "csv_relative_url": "Brazilian-Ecommerce-Azure-Project/refs/heads/main/data/raw/olist_customers_dataset.csv",
