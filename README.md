@@ -60,7 +60,7 @@ An end-to-end cloud data engineering pipeline built on **Microsoft Azure** that 
 
 ## Azure Infrastructure (`Ecommerce_live` Resource Group)
 
-![Azure Resource Group](docs/azure_resource_group.png)
+![Azure Resource Group](docs/02_azure_resource_group.png)
 
 * **Storage Accounts:** `olistecomdatastorageac` (Medallion Lakehouse: `Bronze/`, `Silver/`, `Gold/`), `synapsestorageacc`
 * **Data Factory:** `olist-ecom-data-fac`
