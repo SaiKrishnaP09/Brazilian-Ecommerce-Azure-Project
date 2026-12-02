@@ -12,7 +12,7 @@ An end-to-end cloud data engineering pipeline built on **Microsoft Azure** that 
 
 ## Architecture Overview
 
-![End-to-End Azure Data Engineering Architecture](docs/architecture_diagram.png)
+![End-to-End Azure Data Engineering Architecture](docs/01_architecture_diagram.jpg)
 
 ### End-to-End Data Flow
 1. **Data Sources:** 7 raw e-commerce CSV datasets + `ForEachInput.json` hosted on **GitHub (HTTP)** alongside relational payment records stored in a **MySQL Database** (`OlistDB_fieldpaygo` on Filess.io) and category translations stored in a **MongoDB NoSQL Database** (`OlistNoSQLDB_givinghigh` on Filess.io).
