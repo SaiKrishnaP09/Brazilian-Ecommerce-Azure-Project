@@ -45,7 +45,6 @@ An end-to-end cloud data engineering pipeline built on **Microsoft Azure** that 
   * **Dynamic ForEach + Copy Activity (`ForEach1`):** Iterates through all 7 metadata objects using a single parameterized HTTP source dataset (`DataFromGitHubViaLinkService`) and ADLS Gen2 sink dataset (`CSVFromLinkedServicetoSink`)—eliminating 7 hardcoded copy activities.
   * **Relational SQL Ingestion (`DataFromSQL`):** Sequentially extracts `olist_order_payments` from MySQL (`MySqlTable1`) into the ADLS Gen2 **`Bronze/`** folder (`SQLtoADLS`).
 
-![ADF Pipeline Run Succeeded](docs/adf_pipeline_success.png)
 
 ### 3. Big Data Transformation & NoSQL Enrichment (`databricks/`)
 * Configured **Unity Catalog Storage Credentials & External Locations** (`adls_connector`) backed by an Azure Managed Identity (`olist_access_connector_to_db`) for credential-free access to ADLS Gen2 on Serverless compute.
