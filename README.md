@@ -4,6 +4,12 @@ An end-to-end cloud data engineering pipeline built on **Microsoft Azure** that 
 
 ---
 
+## Dataset
+* **Source:** [Brazilian E-Commerce Public Dataset by Olist (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
+* **Scale & Entities:** ~1.5M+ total records across 9 relational and lookup tables (`orders`, `order_items`, `order_payments`, `order_reviews`, `customers`, `sellers`, `products`, `geolocation`, and `product_category_name_translation`).
+
+---
+
 ## Architecture Overview
 
 ![End-to-End Azure Data Engineering Architecture](docs/architecture_diagram.png)
